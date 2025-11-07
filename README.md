@@ -8,8 +8,7 @@ a passionate Data Analyst with an MCA from Vaagdevi College of Engineering.
  
 📚 Currently learning Machine Learning and Data Engineering concepts.
  
-🌱 Always curious to explore new tools and improve my communication skills.
- 
+🌱 Always curious to explore new tools.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mohammadneha5)
